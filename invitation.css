@@ -827,3 +827,95 @@ html, body { scroll-behavior: smooth; }
   .inv-main section#space { padding-block: 32px 48px; }
   .inv-main #space .section-copy { margin-top: 0; }
 }
+
+/* ===== Compact photo layout: lead photo left, two stacked on the right ===== */
+.inv-gallery--stack {
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto;
+  gap: clamp(8px, .7vw, 12px);
+}
+.inv-gallery--stack img { aspect-ratio: 3 / 2; background: #05070f; }
+.inv-gallery--stack img:first-child {
+  grid-row: 1 / span 2;
+  grid-column: 1;
+  aspect-ratio: auto;
+  height: 100%;
+  object-position: center 70%;
+}
+@media (max-width: 640px) {
+  .inv-gallery--stack { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .inv-gallery--stack img { aspect-ratio: 3 / 2; }
+  .inv-gallery--stack img:first-child { grid-row: auto; grid-column: 1 / -1; aspect-ratio: 2 / 1; height: auto; }
+}
+
+/* Long titles break evenly instead of leaving one word alone */
+.inv-feature-title { text-wrap: balance; }
+
+/* ===== Event detail: tighter rhythm between sections ===== */
+.inv-main--detail section.inv-section { padding-block: clamp(40px, 4vw, 80px); }
+.inv-main--detail .inv-jump + section.inv-section { padding-top: clamp(24px, 2vw, 40px); }
+.inv-main--detail section.inv-section + section.inv-section {
+  border-top: 1px solid rgba(14,80,200,.2);
+}
+.inv-main--detail .inv-prose { max-width: 46em; }
+
+/* Timeline: key moments stand out */
+.inv-days--timeline > div.is-key dd { font-weight: 500; }
+.inv-days--timeline > div.is-key dt { opacity: 1; font-weight: 500; }
+.inv-days--timeline dd small {
+  display: block;
+  font-size: .82em;
+  opacity: .8;
+  font-weight: 400;
+}
+
+/* Speakers: name over affiliation, in a grid */
+.inv-people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15em, 1fr));
+  gap: 0 var(--gutter, 20px);
+  font-family: "Red Hat Display";
+  color: var(--brand-blue);
+}
+.inv-people li {
+  border-top: 1px solid var(--brand-blue);
+  padding: 14px 0 24px;
+  margin: 0;
+}
+.inv-people-name {
+  display: block;
+  font-size: clamp(20px, 1.4vw, 30px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.inv-people-role {
+  display: block;
+  margin-top: .3rem;
+  font-size: clamp(15px, .95vw, 19px);
+  line-height: 1.4;
+  opacity: .85;
+}
+.inv-people-tag {
+  display: inline-block;
+  margin-bottom: .5rem;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.inv-prose .inv-people { margin-bottom: 1.5rem; }
+.inv-prose .inv-row-actions { margin-top: 1.75rem; }
+.inv-prose .inv-row-actions a { text-decoration: none; }
+.inv-lede { font-size: clamp(19px, 1.25vw, 26px) !important; line-height: 1.45 !important; }
+
+@media (max-width: 640px) {
+  .inv-main--detail section.inv-section { padding-block: 32px; }
+  .inv-people { grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  .inv-people li { padding: 10px 0 16px; }
+  .inv-people-name { font-size: 18px; }
+  .inv-people-role { font-size: 14px; }
+}
+
+.inv-prose ul.inv-people { padding-left: 0; }

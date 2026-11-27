@@ -8,7 +8,7 @@
   <title>Projects — PROJCT</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="about.css">
-  <link rel="stylesheet" href="invitation.css?v=3">
+  <link rel="stylesheet" href="invitation.css?v=5">
 </head>
 <body>
 
@@ -70,34 +70,34 @@
     <!-- JUMP MENU -->
     <nav class="container inv-jump" aria-label="Sections on this page">
       <div class="inv-jump-links">
-        <a href="#current">Now on</a>
+        <a href="#current">Next up</a>
         <a href="#programme">Programme</a>
         <a href="#space">The space</a>
       </div>
     </nav>
 
-    <!-- CURRENT PROJECT -->
-    <!-- FOUND: after 6 Dec 2026, remove this section and un-comment the FOUND card in Programme. -->
+    <!-- FEATURED PROJECT -->
+    <!-- Mindy Seu is featured until 15 Dec 2026. After that, move her card to past events and feature the next project. -->
     <section class="panel inv-section" id="current">
       <div class="container">
-        <h2 class="kicker">Now on</h2>
-        <article class="inv-feature" data-status="current">
-          <p class="inv-row-meta"><span class="inv-status inv-status--live">Closes 6 Dec</span></p>
-          <h1 class="inv-feature-title">FOUND<span class="inv-feature-sub">Minigolf Social Club</span></h1>
-          <div class="inv-gallery">
-            <img src="./images/FOUND/found-7.webp" srcset="./images/FOUND/found-7-960.webp 960w, ./images/FOUND/found-7.webp 1920w" sizes="(max-width: 640px) 100vw, 40vw" width="1920" height="1080" loading="lazy" alt="Guests talking at FOUND under blue light, with a putter and ball on a plywood station in the foreground">
-            <img src="./images/FOUND/found-3.webp" width="858" height="1080" loading="lazy" alt="Shot glasses with golf balls fused into the glass, on a brushed steel table">
-            <img src="./images/FOUND/found-5.webp" width="858" height="1267" loading="lazy" alt="A player putts up a ramp at the shopfront, with Queen's Road West outside">
+        <h2 class="kicker">Next up</h2>
+        <article class="inv-feature" data-status="upcoming">
+          <p class="inv-row-meta"><span class="inv-status inv-status--upcoming">Tue 15 Dec, 6 to 9pm</span></p>
+          <h1 class="inv-feature-title">A Sexual History of the Internet<span class="inv-feature-sub">Mindy Seu: performance and talk</span></h1>
+          <div class="inv-gallery inv-gallery--stack">
+            <img src="./images/Mindy Seu/performance-1.webp" srcset="./images/Mindy Seu/performance-1-960.webp 960w, ./images/Mindy Seu/performance-1.webp 1920w" sizes="(max-width: 640px) 100vw, 40vw" width="1920" height="1280" alt="Mindy Seu speaks into a microphone in a dark room, surrounded by an audience lit by their phone screens">
+            <img src="./images/Mindy Seu/performance-2.webp" srcset="./images/Mindy Seu/performance-2-960.webp 960w, ./images/Mindy Seu/performance-2.webp 1920w" sizes="(max-width: 640px) 50vw, 20vw" width="1920" height="1280" loading="lazy" alt="Seen from above, audience members in the dark read from glowing blue phone screens">
+            <img src="./images/Mindy Seu/performance-3.webp" srcset="./images/Mindy Seu/performance-3-960.webp 960w, ./images/Mindy Seu/performance-3.webp 1920w" sizes="(max-width: 640px) 50vw, 20vw" width="1920" height="1280" loading="lazy" alt="A seated audience under violet light reads the shared script from their phones">
           </div>
-          <p class="inv-feature-desc">This is an investigation into rediscovering day-to-day objects and materials under a new light, uncovering hidden narratives within the material properties of reclaimed objects. It's a moment of admiration for utilitarian things that often get overlooked, and an appreciation of embracing irregular results.</p>
+          <p class="inv-feature-desc">A participatory performance tracing the pervasive and perverted origins of our digital tools. The audience reads the histories and citations aloud from a shared script on their phones. It is followed by an open conversation between the panellists and the audience on participation in art, digital art and enablement, equity and representation.</p>
           <dl class="inv-facts">
-            <div><dt>Dates</dt><dd>30 Sep to 6 Dec 2026</dd></div>
-            <div><dt>Where</dt><dd>Sai Ying Pun, Hong Kong</dd></div>
-            <div><dt>Type</dt><dd>PROJCT venture</dd></div>
+            <div><dt>When</dt><dd>Tue 15 Dec 2026, 6 to 9pm</dd></div>
+            <div><dt>Where</dt><dd>189 Queen's Road West, Sai Ying Pun</dd></div>
+            <div><dt>Type</dt><dd>Performance and talk</dd></div>
           </dl>
           <div class="inv-row-actions">
-            <a href="https://189found.club" target="_blank" rel="noopener noreferrer" class="inv-btn inv-btn--fill">Book at 189found.club</a>
-            <a href="projects/found.html" class="inv-btn inv-btn--outline">More about FOUND</a>
+            <a href="https://www.eventbrite.hk/e/mindy-seu-a-sexual-history-of-the-internet-performance-talk-tickets-2005503717606?discount=Mindy-Seu-Friends-of-Ours" target="_blank" rel="noopener noreferrer" class="inv-btn inv-btn--fill">Get tickets on Eventbrite</a>
+            <a href="projects/a-sexual-history-of-the-internet.html" class="inv-btn inv-btn--outline">Programme and panellists</a>
           </div>
         </article>
       </div>
@@ -110,35 +110,15 @@
         <p class="inv-intro">Talks, installations and ventures at 189 Queen's Road West. Select an event for the full programme.</p>
         <ul class="inv-events" role="list">
 
-          <!-- Mindy Seu, day 1. Venue to confirm. -->
+          <!-- FOUND: after 6 Dec 2026, change data-status to "past", the status label to "Past", and move it below the upcoming events. -->
           <li class="inv-event" data-status="upcoming">
-            <div class="inv-event-top"><span>Lecture performance</span><span class="inv-event-status">Upcoming</span></div>
-            <div class="inv-event-img"><img loading="lazy" src="./images/Mindy Seu/sexual-history-book-800.webp" width="800" height="534" alt="A Sexual History of the Internet, the artist book by Mindy Seu, beside two phones showing the performance script"></div>
-            <h3 class="inv-event-title"><a href="projects/a-sexual-history-of-the-internet.html">A Sexual History of the Internet<span class="inv-event-by">Mindy Seu</span></a></h3>
-            <p class="inv-event-meta"><span>Sun 13 Dec 2026</span><span>Hong Kong</span></p>
-            <p class="inv-event-desc">A participatory lecture performance. The audience reads the histories and citations aloud from a shared script on their phones.</p>
-            <span class="inv-event-more" aria-hidden="true">More details</span>
-          </li>
-
-          <!-- Mindy Seu, day 2. Panelists to confirm from the final line-up. -->
-          <li class="inv-event" data-status="upcoming">
-            <div class="inv-event-top"><span>Panel</span><span class="inv-event-status">Upcoming</span></div>
-            <h3 class="inv-event-title"><a href="projects/new-media-art-panel.html">The Current Condition of New Media Art</a></h3>
-            <p class="inv-event-meta"><span>Mon 14 Dec 2026</span><span>Hong Kong</span></p>
-            <p class="inv-event-desc">Performative futures, intimacy in digital space, softer futures, reclaiming agency, and tools that break out of standards.</p>
-            <span class="inv-event-more" aria-hidden="true">More details</span>
-          </li>
-
-          <!-- FOUND: un-comment after 6 Dec 2026 and place it first among past events
-          <li class="inv-event" data-status="past">
-            <div class="inv-event-top"><span>PROJCT venture</span><span class="inv-event-status">Past</span></div>
+            <div class="inv-event-top"><span>PROJCT venture</span><span class="inv-event-status">Closes 6 Dec</span></div>
             <div class="inv-event-img"><img loading="lazy" src="./images/FOUND/found-7-960.webp" alt="Guests at FOUND under blue light, with a putter and ball on a plywood station"></div>
             <h3 class="inv-event-title"><a href="projects/found.html">FOUND<span class="inv-event-by">Minigolf Social Club</span></a></h3>
             <p class="inv-event-meta"><span>30 Sep to 6 Dec 2026</span><span>Sai Ying Pun</span></p>
             <p class="inv-event-desc">A minigolf social club in Sai Ying Pun, rediscovering day-to-day objects and materials under a new light.</p>
             <span class="inv-event-more" aria-hidden="true">More details</span>
           </li>
-          -->
 
           <li class="inv-event" data-status="past">
             <div class="inv-event-top"><span>Installation</span><span class="inv-event-status">Past</span></div>
