@@ -898,6 +898,13 @@ html, body { scroll-behavior: smooth; }
   line-height: 1.4;
   opacity: .85;
 }
+/* Instagram handle under the affiliation */
+.inv-people-handle {
+  display: inline-block;
+  margin-top: .3rem;
+  font-size: clamp(15px, .95vw, 19px);
+  line-height: 1.4;
+}
 .inv-people-tag {
   display: inline-block;
   margin-bottom: .5rem;
